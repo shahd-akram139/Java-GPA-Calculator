@@ -5,10 +5,10 @@ A desktop application developed using **Java AWT** to help students calculate th
 ## 📸 Screenshots
 
 ### Main Interface
-![GPACalculator](screenshots/GPA-Calculator-Home.png)
+![GPA Calculator - Main Interface](./screenshots/GPA-Calculator-Home.png)
 
 ### GPA Calculation
-![GPACalculation](screenshots/GPA-Calculator-Demo.png)
+![GPA Calculator - Calculation Result](./screenshots/GPA-Calculator-Demo.png)
 
 ## ✨ Features
 
